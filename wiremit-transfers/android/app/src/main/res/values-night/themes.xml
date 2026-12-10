@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.WiremitTransfers" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/wiremit_green</item>
+        <item name="colorOnPrimary">@color/wiremit_on_primary</item>
+        <item name="colorPrimaryContainer">@color/wiremit_green_light</item>
+        <item name="colorOnPrimaryContainer">@color/wiremit_green_dark</item>
+        <item name="colorSecondary">@color/wiremit_green</item>
+        <item name="colorSecondaryContainer">@color/wiremit_green_light</item>
+
+        <item name="android:colorBackground">@color/wiremit_surface</item>
+        <item name="colorSurface">@color/wiremit_surface</item>
+        <item name="colorSurfaceVariant">@color/wiremit_surface_variant</item>
+        <item name="colorOnSurface">@color/wiremit_text_primary</item>
+        <item name="colorOnSurfaceVariant">@color/wiremit_text_secondary</item>
+        <item name="colorOutline">@color/wiremit_divider</item>
+
+        <item name="colorError">@color/status_failed_fg</item>
+        <item name="colorErrorContainer">@color/status_failed_bg</item>
+
+        <item name="android:statusBarColor">@color/wiremit_surface</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

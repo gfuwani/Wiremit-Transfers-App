@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="wiremit_green">#6BD8A6</color>
+    <color name="wiremit_green_dark">#A7F3D0</color>
+    <color name="wiremit_green_light">#0A4423</color>
+    <color name="wiremit_surface">#101412</color>
+    <color name="wiremit_surface_variant">#1B211E</color>
+    <color name="wiremit_card">#171D1A</color>
+    <color name="wiremit_text_primary">#E3E8E5</color>
+    <color name="wiremit_text_secondary">#9AA3A0</color>
+    <color name="wiremit_divider">#2A322E</color>
+    <color name="wiremit_on_primary">#003018</color>
+
+    <color name="status_pending_bg">#3D2E00</color>
+    <color name="status_pending_fg">#FCD34D</color>
+    <color name="status_paid_bg">#053D2C</color>
+    <color name="status_paid_fg">#6EE7B7</color>
+    <color name="status_failed_bg">#4A0A0A</color>
+    <color name="status_failed_fg">#FCA5A5</color>
+    <color name="status_cancelled_bg">#1F2937</color>
+    <color name="status_cancelled_fg">#D1D5DB</color>
+
+    <color name="health_ok">#4ADE80</color>
+    <color name="health_bad">#F87171</color>
+    <color name="health_unknown">#6B7280</color>
+</resources>

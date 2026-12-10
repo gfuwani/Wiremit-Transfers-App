@@ -1,0 +1,40 @@
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: wiremit-postgres
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-wiremit_transfers}
+      POSTGRES_USER: ${POSTGRES_USER:-wiremit}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-wiremit_local_dev_password}
+    ports:
+      - "5432:5432"
+    volumes:
+      - ./schema.sql:/docker-entrypoint-initdb.d/01-schema.sql:ro
+      - ./seed.sql:/docker-entrypoint-initdb.d/02-seed.sql:ro
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-wiremit} -d ${POSTGRES_DB:-wiremit_transfers}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  api:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: wiremit-api
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      PORT: ${PORT:-8080}
+      DB_HOST: db
+      DB_PORT: 5432
+      DB_NAME: ${DB_NAME:-wiremit_transfers}
+      DB_USER: ${DB_USER:-wiremit}
+      DB_PASSWORD: ${DB_PASSWORD:-wiremit_local_dev_password}
+    ports:
+      - "${PORT:-8080}:8080"
+
+volumes:
+  pgdata:

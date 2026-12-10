@@ -1,0 +1,19 @@
+# Wiremit Transfers Service
+.env
+*.log
+
+# Gradle / Build
+.gradle/
+**/build/
+**/out/
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# IDE / Local
+.idea/
+*.iml
+local.properties
+.DS_Store
+Thumbs.db
